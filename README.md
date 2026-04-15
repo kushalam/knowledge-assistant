@@ -1,0 +1,15 @@
+# Local Knowledge Assistant
+
+This project includes a "knowledge assistant" that supports querying locally
+stored documents. Capabilities include semantic search, summarization of documents,
+and retrieval augmented generation (RAG). The project uses the LangChain
+framework to implement these capabilities and Ollama as the local AI model runner.
+
+## Capabilities
+
+### Semantic Search
+
+This capability allows searching over the local knowledge store to find text that
+semantically matches user query.
+
+_Summarization_ and _RAG_ are under development.
