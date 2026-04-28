@@ -80,6 +80,11 @@ def load_md(file_path: str | Path,
     return docs
 
 
+
+def load_raw_md(file_path: str | Path) -> str:
+    return Path(file_path).read_text(encoding="utf-8")
+
+
 def load_csv(file_path: str | Path):
     """
     Load a CSV file using LangChain's CSVLoader.

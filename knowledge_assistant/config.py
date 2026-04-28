@@ -16,10 +16,12 @@ TEST_COLLECTION = "test"
 
 #-------------------------------------------------------------------------------
 # Model Configuration
+CHAT_MODEL = "ibm/granite4:micro"
 EMBEDDING_MODEL = "granite-embedding:30m" # context length = 512
 DENSE_MODEL = "granite3-dense:2b" # context length = 4096
 LLM_TEMPERATURE = 0
 VECTOR_SIZE = 384
+CHAT_CTX_LEN = 32768
 CONTEXT_LEN = 4096
 NUM_PREDICT = 2000
 

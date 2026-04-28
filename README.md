@@ -12,4 +12,8 @@ framework to implement these capabilities and Ollama as the local AI model runne
 This capability allows searching over the local knowledge store to find text that
 semantically matches user query.
 
-_Summarization_ and _RAG_ are under development.
+### Summarization
+
+This capability allows the generation of short summaries of documents.
+
+_RAG_ is under development.
