@@ -16,4 +16,7 @@ semantically matches user query.
 
 This capability allows the generation of short summaries of documents.
 
-_RAG_ is under development.
+### Retreival Augmented Generation (RAG)
+
+This capability allows an agent to answer questions about user queries using
+source information contained in local knowledge store.
